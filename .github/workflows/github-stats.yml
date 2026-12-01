@@ -33,7 +33,7 @@ jobs:
           {
             "sourceType": "user",
             "target": "hcivekhsim",
-            "theme": "tokyonight",
+            "theme": "atom",
             "headerStyle": "mac",
             "hostname": "github.com",
             "typingSpeed": 80,
